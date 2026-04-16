@@ -1,5 +1,7 @@
 # Cyprus Weather and Electricity Prices Dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19615330.svg)](https://doi.org/10.5281/zenodo.19615330)
+
 **An open dataset of weather observations for Limassol, Cyprus, joined with
 30-minute Cyprus day-ahead electricity market clearing prices.**
 
@@ -119,7 +121,7 @@ No commercially sensitive or proprietary information is included.
 
 ## How to cite
 
-> SEMDR Project. *Cyprus Weather and Electricity Prices Dataset.*
+> SEMDR Project. *Cyprus Weather and Electricity Prices Dataset.* DOI: 10.5281/zenodo.19615330
 > https://github.com/semdr-project/cyprus-weather-electricity-prices
 
 ---
