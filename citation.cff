@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Cyprus Weather and Electricity Prices Dataset"
+abstract: >
+  Weather observations for Limassol, Cyprus, joined with Cyprus day-ahead
+  electricity market clearing prices at 30-minute resolution. Published by
+  the SEMDR project as an open science output under MIT (code) and
+  CC BY 4.0 (data).
+authors:
+  - name: SEMDR Project Consortium
+type: dataset
+url: "https://github.com/semdr-project/cyprus-weather-electricity-prices"
+license: CC-BY-4.0
+keywords:
+  - weather
+  - electricity-market
+  - cyprus
+  - limassol
+  - open-data
+  - day-ahead-market
+  - DAM
+  - energy
+  - SEMDR
+  - NextGenerationEU
